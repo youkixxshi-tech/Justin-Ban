@@ -16,7 +16,7 @@ from telegram.ext import (
     filters,
 )
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9016977213:AAGKe9YzvLHXJ1SqOzTs8P6bxhcfPkj3XC0")
 PORT = int(os.getenv("PORT", "10000"))
 APP_URL = (os.getenv("APP_URL") or os.getenv("RENDER_EXTERNAL_URL") or "").strip().rstrip("/")
 
